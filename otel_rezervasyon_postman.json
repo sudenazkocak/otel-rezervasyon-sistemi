@@ -1,0 +1,55 @@
+{
+  "info": {
+    "name": "Otel Rezervasyon Sistemi API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Odaları Listele (GET)",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "http://localhost:8080/api/odalar", "host": ["localhost"], "port": "8080", "path": ["api", "odalar"] }
+      }
+    },
+    {
+      "name": "Misafirleri Listele (GET)",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "http://localhost:8080/api/misafirler", "host": ["localhost"], "port": "8080", "path": ["api", "misafirler"] }
+      }
+    },
+    {
+      "name": "Misafir Ekle (POST)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"ad\": \"Ahmet\",\n  \"soyad\": \"Demir\",\n  \"tcPasaportNo\": \"12345678901\",\n  \"telefon\": \"05321112233\",\n  \"ePosta\": \"ahmet@ornek.com\"\n}"
+        },
+        "url": { "raw": "http://localhost:8080/api/misafirler", "host": ["localhost"], "port": "8080", "path": ["api", "misafirler"] }
+      }
+    },
+    {
+      "name": "Rezervasyonları Listele (GET)",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "http://localhost:8080/api/rezervasyonlar", "host": ["localhost"], "port": "8080", "path": ["api", "rezervasyonlar"] }
+      }
+    },
+    {
+      "name": "Personelleri Listele (GET)",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "http://localhost:8080/api/personeller", "host": ["localhost"], "port": "8080", "path": ["api", "personeller"] }
+      }
+    },
+    {
+      "name": "Ödemeleri Listele (GET)",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "http://localhost:8080/api/odemeler", "host": ["localhost"], "port": "8080", "path": ["api", "odemeler"] }
+      }
+    }
+  ]
+}
